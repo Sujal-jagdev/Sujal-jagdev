@@ -1,6 +1,6 @@
 [![MasterHead](https://i.pinimg.com/originals/81/17/8b/81178b47a8598f0c81c4799f2cdd4057.gif)](https://github.com/sujal-jagdev)
 
-<h1 align="center">👋 Hello, I'm Sujal Jagdev</h1>
+<h1 align="center">👋 Hello, I'm Sujal Jagdev</h1> 
 <h3 align="center">🚀 Full Stack Developer | Crafting Seamless Digital Experiences</h3>
 
 <img align="right" alt="Coding" width="400" src="https://cdn.dribbble.com/users/2069402/screenshots/5574718/gif-4mb.gif">
