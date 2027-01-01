@@ -84,7 +84,7 @@
 
 <table>
 <tr>
-<td align="center" width="110"><img src="https://skillicons.dev/icons?i=aws" width="56" height="56" alt="AWS" /><br /><sub><b>AWS</b></sub></td>
+<td align="center" width="110"><img src="https://skillicons.dev/icons?i=hostinger" width="56" height="56" alt="AWS" /><br /><sub><b>Hostinger</b></sub></td>
 <td align="center" width="110"><img src="https://skillicons.dev/icons?i=vercel" width="56" height="56" alt="Vercel" /><br /><sub><b>Vercel</b></sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/render/46E3B7" width="56" height="56" alt="Render" /><br /><sub><b>Render</b></sub></td>
 <td align="center" width="110"><img src="https://cdn.simpleicons.org/railway/8B5CF6" width="56" height="56" alt="Railway" /><br /><sub><b>Railway</b></sub></td>
