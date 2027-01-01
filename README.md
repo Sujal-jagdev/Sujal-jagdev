@@ -15,8 +15,8 @@
 <img align="right" alt="Coding animation" width="320" src="https://cdn.dribbble.com/users/2069402/screenshots/5574718/gif-4mb.gif" />
 
 - ✅ **Completed** MERN Stack Certification
-- 💻 Currently working as a **Software Engineering Intern**
-- 🌱 Exploring **Advanced Backend Architectures & Microservices**
+- 💻 **1+ Year of Experience** in MERN Stack & Shopify App Development
+- 🤖 Exploring **Artificial Intelligence, Generative AI & AI-Powered Applications**
 - 📫 Reach me at **sujal.devspace@gmail.com**
 
 <br clear="both" />
